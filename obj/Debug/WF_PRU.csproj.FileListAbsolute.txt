@@ -1,0 +1,11 @@
+C:\Users\UPN\Desktop\Eduar Nicolas Fernandez Vargas Machuca\WF_PRU\bin\Debug\WF_PRU.exe.config
+C:\Users\UPN\Desktop\Eduar Nicolas Fernandez Vargas Machuca\WF_PRU\bin\Debug\WF_PRU.exe
+C:\Users\UPN\Desktop\Eduar Nicolas Fernandez Vargas Machuca\WF_PRU\bin\Debug\WF_PRU.pdb
+C:\Users\UPN\Desktop\Eduar Nicolas Fernandez Vargas Machuca\WF_PRU\obj\Debug\WF_PRU.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\Eduar Nicolas Fernandez Vargas Machuca\WF_PRU\obj\Debug\WF_PRU.Form1.resources
+C:\Users\UPN\Desktop\Eduar Nicolas Fernandez Vargas Machuca\WF_PRU\obj\Debug\WF_PRU.Properties.Resources.resources
+C:\Users\UPN\Desktop\Eduar Nicolas Fernandez Vargas Machuca\WF_PRU\obj\Debug\WF_PRU.csproj.GenerateResource.cache
+C:\Users\UPN\Desktop\Eduar Nicolas Fernandez Vargas Machuca\WF_PRU\obj\Debug\WF_PRU.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\Eduar Nicolas Fernandez Vargas Machuca\WF_PRU\obj\Debug\WF_PRU.exe
+C:\Users\UPN\Desktop\Eduar Nicolas Fernandez Vargas Machuca\WF_PRU\obj\Debug\WF_PRU.pdb
+C:\Users\UPN\Desktop\Eduar Nicolas Fernandez Vargas Machuca\WF_PRU\obj\Debug\WF_PRU.exe.config
